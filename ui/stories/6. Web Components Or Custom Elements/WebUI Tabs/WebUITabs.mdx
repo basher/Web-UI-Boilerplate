@@ -4,6 +4,8 @@ import * as WebUITabs from './WebUITabs.stories';
 <Meta of={WebUITabs} />
 
 # `<webui-tabs>`
+- The tab panels use the HTML `hidden` attribute, in conjunction with the [hidden until found state](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/hidden#the_hidden_until_found_state), enabling content to be accessible to the browser's "find in page" feature or to fragment navigation.
+
 <Canvas of={WebUITabs.WebUITabs} />
 
 ## Accessibility and responsive behaviour considerations
@@ -33,3 +35,4 @@ Attribute | Behaviour
 
 ## Browser compatibility
 <baseline-status featureId="container-queries"></baseline-status>
+<baseline-status featureId="hidden-until-found"></baseline-status>

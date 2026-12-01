@@ -4,7 +4,7 @@ import * as WebUIDisclosure from './WebUIDisclosure.stories';
 <Meta of={WebUIDisclosure} />
 
 # `<webui-disclosure>`
-- Shows/hides content using the HTML `hidden` attribute.
+- Shows/hides content using the HTML `hidden` attribute, in conjunction with the [hidden until found state](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Global_attributes/hidden#the_hidden_until_found_state), enabling content to be accessible to the browser's "find in page" feature or to fragment navigation.
 - Use this Web Component when [accordion](/docs/components-accordion--docs) or [tabs](/docs/web-components-or-custom-elements-webui-tabs--docs) components cannot be used.
 - Also see the [ARIA APG disclosure pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/).
 
@@ -23,3 +23,6 @@ Attribute | Behaviour
 `data-content` | Required. Content to be shown/hidden.
 `data-bind-escape-key` | Optional. Clicking the <kbd>esc</kbd> key hides the content.
 `data-bind-click-outside` | Optional. Hides the content when clicking anywhere outside the Web Component.
+
+## Browser compatibility
+<baseline-status featureId="hidden-until-found"></baseline-status>

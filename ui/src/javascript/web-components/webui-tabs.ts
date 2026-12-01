@@ -48,7 +48,7 @@ class WebUITabs extends HTMLElement {
 
         // Hide all tabpanels.
         this.tabpanels.forEach((tabpanel) => {
-            tabpanel.setAttribute('hidden', '');
+            tabpanel.setAttribute('hidden', 'until-found');
         });
 
         // Update clicked tab and related tabpanel properties.
@@ -109,7 +109,7 @@ class WebUITabs extends HTMLElement {
     private createTabs(): void {
         // Hide all tabpanels initially.
         this.tabpanels.forEach((tabpanel) => {
-            tabpanel.setAttribute('hidden', '');
+            tabpanel.setAttribute('hidden', 'until-found');
         });
 
         // Update tablist properties.

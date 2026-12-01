@@ -21,6 +21,6 @@ Display.
 The CSS utility class behaves the same as the HTML attrribute.
 ----------------------------------------------------------------------------
 */
-:is(.u-hidden, [hidden]) {
+:is(.u-hidden, [hidden]:not([hidden='until-found'])) {
     display: none;
 }

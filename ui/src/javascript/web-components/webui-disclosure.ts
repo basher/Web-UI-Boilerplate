@@ -61,7 +61,7 @@ class WebUIDisclosure extends HTMLElement {
     protected setupA11y(): void {
         this.trigger?.removeAttribute('hidden');
         this.trigger?.setAttribute('aria-expanded', 'false');
-        this.content?.setAttribute('hidden', '');
+        this.content?.setAttribute('hidden', 'until-found');
 
         // Auto-generate unique 'id' and 'aria-controls' attributes, using button 'parentElement' className or nodeName as a sensible prefix (only if the content to be shown does not already have an 'id').
         if (this.trigger?.parentElement) {
@@ -93,7 +93,7 @@ class WebUIDisclosure extends HTMLElement {
     private hideContent(e?: KeyboardEvent): void {
         if (this.trigger?.getAttribute('aria-expanded') === 'true') {
             this.trigger?.setAttribute('aria-expanded', 'false');
-            this.content?.setAttribute('hidden', '');
+            this.content?.setAttribute('hidden', 'until-found');
 
             // Set keyboard :FOCUS on the trigger button.
             if (e?.type === 'keyup') {
