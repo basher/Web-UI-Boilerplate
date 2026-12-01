@@ -59,6 +59,12 @@
     padding: var(--webui-gutter-m);
     position: absolute;
     z-index: 1; /* Needed when using <webui-disclosure>. */
+
+    /* Needed when using <webui-disclosure> with hidden="until-found". */
+    &[hidden='until-found'] {
+        border: 0;
+        padding: 0;
+    }
 }
 
 /* Navigation with dropdown lists. */

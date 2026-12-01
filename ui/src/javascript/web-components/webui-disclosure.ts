@@ -52,7 +52,11 @@ class WebUIDisclosure extends HTMLElement {
             target?.getAttribute('aria-expanded') === 'true' || false;
 
         target?.setAttribute('aria-expanded', Boolean(!isExpanded).toString());
-        this.content?.toggleAttribute('hidden');
+        if (!isExpanded) {
+            this.content?.removeAttribute('hidden');
+        } else {
+            this.content?.setAttribute('hidden', 'until-found');
+        }
     }
 
     /**
